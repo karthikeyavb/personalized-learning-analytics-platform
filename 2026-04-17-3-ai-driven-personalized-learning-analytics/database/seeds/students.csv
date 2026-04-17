@@ -1,0 +1,4 @@
+username,email,first_name,last_name,institution,target_score,preferred_subjects,learning_style,course_id,progress,average_score,engagement_score,metric_date,total_time_spent,clicks,predicted_score,cluster_label,risk_level,completed
+student1,aanya@example.com,Aanya,Rao,Demo University,85,"Mathematics,Science",adaptive,1,48,68,71,2026-04-17,44,58,73,steady,medium,false
+student2,rohit@example.com,Rohit,Das,Demo University,88,"Mathematics,Data Science",blended,2,66,81,92,2026-04-17,61,74,85,focused,low,false
+student3,meera@example.com,Meera,Nair,Demo University,83,"Science,Language Arts",visual,3,35,57,48,2026-04-17,29,28,61,needs_support,high,false
